@@ -1,0 +1,102 @@
+/* ---------------------------------------------------------
+   UNIVERSAL BASE STYLES
+--------------------------------------------------------- */
+:root {
+    --primary-color: #43683a;
+    --text-color: #333;
+    --bg-light: #f5f7fa;
+    --font-main: 'Poppins', sans-serif;
+
+}
+
+/* Change all primary buttons to green */
+.btn-primary {
+    background-color: #000000;
+    border-color: #43683a;
+    color: #fff; /* ensures text is readable */
+    transition: background-color 0.3s ease;
+}
+
+.btn-primary:hover,
+.btn-primary:focus,
+.btn-primary:active {
+    background-color: #36572e; /* slightly darker on hover */
+    border-color: #36572e;
+}
+
+body {
+    font-family: var(--font-main);
+    color: var(--text-color);
+    background-color: var(--bg-light);
+    margin: 0;
+}
+
+
+/* Improve spacing */
+section {
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+
+/* Headings */
+h1, h2, h3, h4 {
+    font-family: 'Bebas Neue', sans-serif;
+    letter-spacing: 1px;
+    color: var(--primary-color);
+
+}
+
+/* Links */
+a {
+    transition: 0.3s ease;
+}
+a:hover {
+    opacity: 0.8;
+}
+
+/* ---------------------------------------------------------
+   HERO SECTION
+--------------------------------------------------------- */
+.hero {
+    background: linear-gradient(to bottom right, #43683a, #43683a);
+    color: white;
+    height: 60vh;
+    text-align: center;
+    padding: 40px 0;
+}
+
+/* Ensures text looks good */
+.hero h1, 
+.hero p {
+    color: white;
+}
+
+/* ---------------------------------------------------------
+   CONTENT BLOCKS
+--------------------------------------------------------- */
+.content-block {
+    background: white;
+    border-radius: 10px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.content-block:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+}
+
+/* Section title */
+.section-title {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--primary-color);
+}
+
+/* ---------------------------------------------------------
+   FOOTER
+--------------------------------------------------------- */
+footer {
+    background-color: white;
+    border-top: 1px solid #ddd;
+    color: #777;
+}
