@@ -22,7 +22,7 @@
 <body>
 
     <!-- NAVBAR -->
-    <nav class="navbar navbar-expand-lg bg-white shadow-sm py-3">
+    <nav id="top" class="navbar navbar-expand-lg bg-white shadow-sm py-3">
         <div class="container">
             <a class="navbar-brand fw-bold display-4" href="#">Huberman Lab</a>
         </div>
@@ -34,6 +34,7 @@
             <h1 class="display-4 fw-bold">Protocols</h1>
             <p class="lead mt-3">Science and science-based tools for everyday life.</p>
             <a href="hubermangame.html" class="btn btn-primary btn-lg mt-4">Breathing Tools</a>
+            <a href="resume.html" class="btn btn-primary btn-lg mt-4">View my Resume</a>
         </div>
     </header>
 
@@ -41,11 +42,8 @@
  <section class="container my-5">
         <h2>Breathing Video</h2>
         <div class="ratio ratio-16x9">
-            <iframe width="560" height="315" src="https://www.youtube.com/embed/x4m_PdFbu-s?si=_mdhtSZirzVrRWuz" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>            
-        </div>
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/x4m_PdFbu-s?si=Ow0yc-iiig8XjNVY" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>        </div>
     </section>
-
-
 
     <!-- CONTENT SECTION -->
     <section id="content" class="py-5">
@@ -79,10 +77,102 @@
         </div>
     </section>
 
+    <!-- My Favorites -->
+     <section class="container my-5">
+        <h2>My Favorite Podacst Episodes</h2>
+        <ol>
+            <li>Health</li>
+            <ul>
+                <li>Female Hormone Health, PCOS, Endometriosis, Fertility & Breast Cancer | Dr. Thais Aliabadi</li>
+                <li>How Different Diets Impact Your Health | Dr. Christopher Gardner</li>
+            </ul>
+
+
+            <li>Psychology</li>
+            <ul>
+                <li>Science & Health Benefits of Belief in God & Religion | Dr. David DeSteno</li>
+                <li>Essentials: Controlling Your Dopamine for Motivation, Focus & Satisfaction</li>
+                <li>How to Grow From Doing Hard Things | Michael Easter</li>
+            </ul>
+
+        </ol>
+    
+    <!--Image-->
+        <a href="https://www.hubermanlab.com/" target="_blank">
+        <img src="drandrewhuberman.png" alt="Dr. Andrew Huberman">
+        </a>
+    </section>
+
+
+
+
+    <!-- Tableau Embed -->
+    <section class="container my-5">
+        <h2>Everyone Elses Favorite Episodes</h2>
+       
+<div class="ratio ratio-16x9">
+    <div class='tableauPlaceholder' id='viz1765214495158' style='position: relative'>
+        <noscript>
+            <a href='#'>
+                <img alt='Guest Dashboard' 
+                     src='https://public.tableau.com/static/images/An/AndrewHubermanYoutubeDataAnalysisGuestEpisodes/GuestDashboard/1_rss.png' 
+                     style='border: none' />
+            </a>
+        </noscript>
+
+        <object class='tableauViz' style='display: none;'>
+            <param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' />
+            <param name='embed_code_version' value='3' />
+            <param name='site_root' value='' />
+            <param name='name' value='AndrewHubermanYoutubeDataAnalysisGuestEpisodes/GuestDashboard' />
+            <param name='tabs' value='no' />
+            <param name='toolbar' value='yes' />
+            <param name='static_image' value='https://public.tableau.com/static/images/An/AndrewHubermanYoutubeDataAnalysisGuestEpisodes/GuestDashboard/1.png' />
+            <param name='animate_transition' value='yes' />
+            <param name='display_static_image' value='yes' />
+            <param name='display_spinner' value='yes' />
+            <param name='display_overlay' value='yes' />
+            <param name='display_count' value='yes' />
+            <param name='language' value='en-US' />
+        </object>
+    </div>
+</div>
+
+<script type='text/javascript'>
+    var divElement = document.getElementById('viz1765214495158');
+    var vizElement = divElement.getElementsByTagName('object')[0];
+
+    // Responsive sizing
+    if (divElement.offsetWidth > 800) {
+        vizElement.style.width = '100%';
+        vizElement.style.height = '850px';
+    } 
+    else if (divElement.offsetWidth > 500) {
+        vizElement.style.width = '100%';
+        vizElement.style.height = '850px';
+    } 
+    else {
+        vizElement.style.width = '100%';
+        vizElement.style.height = '1400px';
+    }
+
+    // Load Tableau API
+    var scriptElement = document.createElement('script');
+    scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';
+    vizElement.parentNode.insertBefore(scriptElement, vizElement);
+</script>
+
+    </section>
+
+    <section class="container my-5">
+        <p id="bottom">End of Content</p>
+        <p><a href="#top">Back to top</a></p>
+
+    </section>
+
     <!-- FOOTER -->
     <footer class="py-4 text-center">
         <p class="mb-0">&copy; 2025 Lily</p>
     </footer>
-
 </body>
 </html>
